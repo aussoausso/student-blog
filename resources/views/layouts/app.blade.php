@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Blog</title>
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+</head>
+<body>
+    <nav>
+        <a href="{{ route('home') }}">🏠 Home</a>
+        <a href="{{ route('posts.index') }}">📝 Posts</a>
+        <a href="{{ route('posts.create') }}">➕ New Post</a>
+    </nav>
+
+    <main>
+        @yield('content')
+    </main>
+</body>
+</html>
